@@ -1,17 +1,15 @@
 <!-- Header Capsule Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:C084FC&height=210&section=header&text=Hey%20There!%20I'm%20Aryan%20Awasthi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Systems%20Curious&descAlignY=58&descSize=18&animation=fadeIn" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7F1D1D,100:DC2626&height=210&section=header&text=Hey%20There!%20I'm%20Aryan%20Awasthi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Systems%20Curious&descAlignY=58&descSize=18&animation=fadeIn" alt="Header"/>
 </p>
-
-
 
 <!-- Contact Badges -->
 <p align="center">
   <a href="https://github.com/aryan2064">
-    <img src="https://komarev.com/ghpvc/?username=aryan2064&label=Profile%20Views&color=7C3AED&style=flat-square" alt="Profile Views"/>
+    <img src="https://komarev.com/ghpvc/?username=aryan2064&label=Profile%20Views&color=7F1D1D&style=flat-square" alt="Profile Views"/>
   </a>
   <a href="https://your-portfolio-link-here.com">
-    <img src="https://img.shields.io/badge/Portfolio-Live-C084FC?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-Live-DC2626?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/aryan-awasthi-9402b3289/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -21,7 +19,7 @@
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7C3AED&height=2&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=7F1D1D&height=2&section=header" width="100%"/>
 
 ## About
 
@@ -35,7 +33,7 @@
 <br clear="right"/>
 
 <br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7C3AED&height=2&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=7F1D1D&height=2&section=header" width="100%"/>
 
 ## Tech Stack
 
@@ -63,7 +61,7 @@
 </p>
 
 <br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7C3AED&height=2&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=7F1D1D&height=2&section=header" width="100%"/>
 
 ## Featured Projects
 
@@ -94,7 +92,7 @@
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
-        <img src="https://img.shields.io/badge/TCP_Sockets-7C3AED?style=flat-square" alt="TCP Sockets"/>
+        <img src="https://img.shields.io/badge/TCP_Sockets-DC2626?style=flat-square" alt="TCP Sockets"/>
         <img src="https://img.shields.io/badge/SHA--256-14B8A6?style=flat-square" alt="SHA-256"/>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
         <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod"/>
@@ -133,7 +131,7 @@
         <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
         <img src="https://img.shields.io/badge/Canvas_API-14B8A6?style=flat-square" alt="Canvas API"/>
         <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" alt="Webpack"/>
-        <img src="https://img.shields.io/badge/REST_APIs-7C3AED?style=flat-square" alt="REST APIs"/>
+        <img src="https://img.shields.io/badge/REST_APIs-DC2626?style=flat-square" alt="REST APIs"/>
         <img src="https://img.shields.io/badge/DOM-0F172A?style=flat-square" alt="DOM"/>
       </p>
       <p align="center">
@@ -146,7 +144,7 @@
 </table>
 
 <br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7C3AED&height=2&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=7F1D1D&height=2&section=header" width="100%"/>
 
 ## Project Collections
 
@@ -157,7 +155,7 @@
       Python utilities for scraping, APIs, encryption, media downloading, image processing, and DFS/BFS pathfinding.
       <br/><br/>
       <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python"/>
-      <img src="https://img.shields.io/badge/BeautifulSoup-7C3AED?style=flat-square" alt="BeautifulSoup"/>
+      <img src="https://img.shields.io/badge/BeautifulSoup-DC2626?style=flat-square" alt="BeautifulSoup"/>
       <img src="https://img.shields.io/badge/DFS%2FBFS-14B8A6?style=flat-square" alt="DFS BFS"/>
       <img src="https://img.shields.io/badge/CLI-0F172A?style=flat-square" alt="CLI"/>
       <br/><br/>
@@ -170,7 +168,7 @@
       C++ terminal projects covering expression parsing, state machines, game logic, and graph traversal.
       <br/><br/>
       <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-      <img src="https://img.shields.io/badge/Stacks-7C3AED?style=flat-square" alt="Stacks"/>
+      <img src="https://img.shields.io/badge/Stacks-DC2626?style=flat-square" alt="Stacks"/>
       <img src="https://img.shields.io/badge/FSM-14B8A6?style=flat-square" alt="FSM"/>
       <img src="https://img.shields.io/badge/DFS%2FBFS-0F172A?style=flat-square" alt="DFS BFS"/>
       <br/><br/>
@@ -184,7 +182,7 @@
       <br/><br/>
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
       <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python"/>
-      <img src="https://img.shields.io/badge/Quantum_Circuits-7C3AED?style=flat-square" alt="Quantum Circuits"/>
+      <img src="https://img.shields.io/badge/Quantum_Circuits-DC2626?style=flat-square" alt="Quantum Circuits"/>
       <img src="https://img.shields.io/badge/Visualization-14B8A6?style=flat-square" alt="Visualization"/>
       <br/><br/>
       <a href="https://github.com/aryan2064/Quantum-Computing">
@@ -195,7 +193,7 @@
 </table>
 
 <br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7C3AED&height=2&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=DC2626&height=2&section=header" width="100%"/>
 
 ## Contact
 
@@ -213,5 +211,5 @@
 
 <!-- Footer Capsule Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:7C3AED,100:0F172A&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=65" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:7F1D1D,100:0F172A&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=65" alt="Footer"/>
 </p>
