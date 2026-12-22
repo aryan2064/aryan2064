@@ -8,8 +8,18 @@
   <a href="https://github.com/aryan2064">
     <img src="https://komarev.com/ghpvc/?username=aryan2064&label=Profile%20Views&color=7F1D1D&style=flat-square" alt="Profile Views"/>
   </a>
+
+  <!-- Portfolio button: uncomment after adding your portfolio URL.
   <a href="https://your-portfolio-link-here.com">
     <img src="https://img.shields.io/badge/Portfolio-Live-DC2626?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  -->
+
+<a href="https://leetcode.com/u/aryan2064/">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode-api-faisalshohag.vercel.app%2Faryan2064&query=%24.totalSolved&label=LeetCode&suffix=%20solved&color=FFA116&style=flat-square&logo=leetcode&logoColor=white&cacheSeconds=3600" alt="LeetCode problems solved"/>
+</a>
+  <a href="https://codeforces.com/profile/aryan2064">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Daryan2064&query=%24.result%5B0%5D.rating&label=Codeforces&prefix=Rating%20&color=1F8ACB&style=flat-square&logo=codeforces&logoColor=white&cacheSeconds=3600" alt="Codeforces rating"/>
   </a>
   <a href="https://www.linkedin.com/in/aryan-awasthi-9402b3289/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -40,24 +50,32 @@
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod"/>
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black" alt="Webpack"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Pyodide-3775A9?style=for-the-badge" alt="Pyodide"/>
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" alt="WebAssembly"/>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 </p>
 
 <br/>
@@ -68,23 +86,43 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Detoxify</h3>
+      <h3 align="center">Raspberry Pi Pico Simulator</h3>
       <p align="center">
-        A Chrome Manifest V3 extension and Node.js backend that replaces YouTube's default home feed with a personalized, distraction-free learning feed.
+        A browser-based circuit simulator with a custom net-resolution engine, 10 interactive component types, and MicroPython-style execution through Pyodide in a Web Worker.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
-        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-        <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube API"/>
+        <img src="https://img.shields.io/badge/Pyodide-3775A9?style=flat-square" alt="Pyodide"/>
+        <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly"/>
+        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
       </p>
       <p align="center">
-        <a href="https://github.com/aryan2064/Detoxify">
+        <a href="https://github.com/aryan2064/Raspberry-PI-Pico-Simulator">
           <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
         </a>
       </p>
     </td>
+    <td width="50%" valign="top">
+      <h3 align="center">HireGuard</h3>
+      <p align="center">
+        An explainable recruitment fraud risk analysis tool combining machine learning, document extraction, cross-source evidence checks, and semantic similarity with case graphs.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/aryan2064/HireGuard">
+          <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center">Campus P2P File Distribution</h3>
       <p align="center">
@@ -103,39 +141,20 @@
         </a>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Healthcare App</h3>
+      <h3 align="center">Detoxify</h3>
       <p align="center">
-        A native Android healthcare prototype with login/register, doctor discovery, appointment booking, medicine ordering, lab-test booking, carts, order history, and health articles.
+        A Chrome Manifest V3 extension and Node.js backend that replaces YouTube's default home feed with a personalized, distraction-free learning feed.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-        <img src="https://img.shields.io/badge/XML-0060AC?style=flat-square" alt="XML"/>
+        <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
+        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+        <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube API"/>
       </p>
       <p align="center">
-        <a href="https://github.com/aryan2064/healthcare-app">
-          <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">web-wonders</h3>
-      <p align="center">
-        A collection of 22 HTML/CSS/JavaScript projects covering DOM manipulation, browser APIs, API integrations, games, dashboards, algorithms, Canvas visualization, and Canvas animation.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-        <img src="https://img.shields.io/badge/Canvas_API-14B8A6?style=flat-square" alt="Canvas API"/>
-        <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" alt="Webpack"/>
-        <img src="https://img.shields.io/badge/REST_APIs-DC2626?style=flat-square" alt="REST APIs"/>
-        <img src="https://img.shields.io/badge/DOM-0F172A?style=flat-square" alt="DOM"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/aryan2064/web-wonders">
+        <a href="https://github.com/aryan2064/Detoxify">
           <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
         </a>
       </p>
