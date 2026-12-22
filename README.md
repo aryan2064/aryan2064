@@ -5,28 +5,30 @@
 
 <!-- Contact Badges -->
 <p align="center">
-  <a href="https://github.com/aryan2064">
-    <img src="https://komarev.com/ghpvc/?username=aryan2064&label=Profile%20Views&color=7F1D1D&style=flat-square" alt="Profile Views"/>
-  </a>
-
-  <!-- Portfolio button: uncomment after adding your portfolio URL.
+<!-- Portfolio button: uncomment after adding your portfolio URL.
   <a href="https://your-portfolio-link-here.com">
     <img src="https://img.shields.io/badge/Portfolio-Live-DC2626?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
   -->
-
-<a href="https://leetcode.com/u/aryan2064/">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode-api-faisalshohag.vercel.app%2Faryan2064&query=%24.totalSolved&label=LeetCode&suffix=%20solved&color=FFA116&style=flat-square&logo=leetcode&logoColor=white&cacheSeconds=3600" alt="LeetCode problems solved"/>
-</a>
+  <!-- <br/> -->
+  <a href="https://leetcode.com/u/aryan2064/">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode-api-faisalshohag.vercel.app%2Faryan2064&query=%24.totalSolved&label=LeetCode&suffix=%20solved&color=FFA116&style=flat-square&logo=leetcode&logoColor=white&cacheSeconds=3600" alt="LeetCode problems solved"/>
+  </a>
   <a href="https://codeforces.com/profile/aryan2064">
     <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Daryan2064&query=%24.result%5B0%5D.rating&label=Codeforces&prefix=Rating%20&color=1F8ACB&style=flat-square&logo=codeforces&logoColor=white&cacheSeconds=3600" alt="Codeforces rating"/>
   </a>
+  <br/>
   <a href="https://www.linkedin.com/in/aryan-awasthi-9402b3289/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:aryanawasthi1974@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
+  <!-- Portfolio button: uncomment after adding your portfolio URL.
+  <a href="https://your-portfolio-link-here.com">
+    <img src="https://img.shields.io/badge/Portfolio-Live-DC2626?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  -->
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=7F1D1D&height=2&section=header" width="100%"/>
