@@ -1,215 +1,89 @@
-<!-- Header Capsule Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7F1D1D,100:DC2626&height=210&section=header&text=Hey%20There!%20I'm%20Aryan%20Awasthi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Systems%20Curious&descAlignY=58&descSize=18&animation=fadeIn" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7F1D1D,100:DC2626&height=210&section=header&text=Aryan%20Awasthi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20Backend%20%26%20Systems&descAlignY=58&descSize=18&animation=fadeIn" alt="Aryan Awasthi — Software Engineering, Backend and Systems"/>
 </p>
 
-<!-- Contact Badges -->
-<p align="center">
-  <a href="https://github.com/aryan2064">
-    <img src="https://komarev.com/ghpvc/?username=aryan2064&label=Profile%20Views&color=7F1D1D&style=flat-square" alt="Profile Views"/>
-  </a>
-  <a href="https://your-portfolio-link-here.com">
-    <img src="https://img.shields.io/badge/Portfolio-Live-DC2626?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/aryan-awasthi-9402b3289/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:aryanawasthi1974@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+B.Tech Computer Science student interested in **backend engineering, distributed systems, and developer tools**.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7F1D1D&height=2&section=header" width="100%"/>
+I enjoy building software that goes beyond the interface: network protocols, simulation engines, data pipelines, and systems whose behavior can be tested and explained.
 
-## About
+[LinkedIn](https://www.linkedin.com/in/aryan-awasthi-9402b3289/) · [Email](mailto:aryanawasthi1974@gmail.com)
 
-<img align="right" alt="Developer workspace illustration" width="360" src="./assets/about-coding.svg"/>
+---
 
-- I enjoy building practical software and learning by turning ideas into working projects.
-- Comfortable moving between frontend, backend, mobile, scripting, and systems fundamentals.
-- Curious about clean architecture, distributed systems, browser tooling, and useful developer-facing products.
-- Reach me at **aryanawasthi1974@gmail.com**.
+## Featured projects
 
-<br clear="right"/>
+### [Raspberry Pi Pico Simulator](https://github.com/aryan2064/Raspberry-PI-Pico-Simulator)
+**Browser-based circuit simulation and Python execution**
 
-<br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7F1D1D&height=2&section=header" width="100%"/>
+A client-side virtual lab for building Raspberry Pi Pico circuits, wiring electronic components, and running MicroPython-style programs without physical hardware.
 
-## Tech Stack
+- Custom simulation engine uses union-find to resolve connected pins into electrical nets, with digital and simplified analog signal propagation and multi-driver conflict detection.
+- Pyodide (WebAssembly) runs Python in a Web Worker with a custom `machine.Pin` and `machine.PWM` compatibility layer; worker termination and topology replay support stopping and restarting scripts.
+- Models the Pico's 40-pin header and 10 placeable components, including sensors, a stepper motor, and RC timing components. The repository contains 169 regular tests and a separate real-Pyodide integration check.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black" alt="Webpack"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
-</p>
+`TypeScript` · `React` · `Pyodide` · `Web Workers` · `WebAssembly` · `Vitest`
 
-<br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7F1D1D&height=2&section=header" width="100%"/>
+### [HireGuard](https://github.com/aryan2064/HireGuard)
+**Explainable recruitment fraud risk triage**
 
-## Featured Projects
+A local-first investigation tool for reviewing suspicious job offers, comparing recruiter messages with supporting documents, and surfacing evidence for human review.
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Detoxify</h3>
-      <p align="center">
-        A Chrome Manifest V3 extension and Node.js backend that replaces YouTube's default home feed with a personalized, distraction-free learning feed.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
-        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-        <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube API"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/aryan2064/Detoxify">
-          <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Campus P2P File Distribution</h3>
-      <p align="center">
-        A LAN-focused peer-to-peer file sharing system with tracker-based discovery, custom TCP piece exchange, SHA-256 verification, resumable manifests, and a React dashboard.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
-        <img src="https://img.shields.io/badge/TCP_Sockets-DC2626?style=flat-square" alt="TCP Sockets"/>
-        <img src="https://img.shields.io/badge/SHA--256-14B8A6?style=flat-square" alt="SHA-256"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/aryan2064/Campus-P2P-File-Distribution-System">
-          <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Healthcare App</h3>
-      <p align="center">
-        A native Android healthcare prototype with login/register, doctor discovery, appointment booking, medicine ordering, lab-test booking, carts, order history, and health articles.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-        <img src="https://img.shields.io/badge/XML-0060AC?style=flat-square" alt="XML"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/aryan2064/healthcare-app">
-          <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">web-wonders</h3>
-      <p align="center">
-        A collection of 22 HTML/CSS/JavaScript projects covering DOM manipulation, browser APIs, API integrations, games, dashboards, algorithms, Canvas visualization, and Canvas animation.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-        <img src="https://img.shields.io/badge/Canvas_API-14B8A6?style=flat-square" alt="Canvas API"/>
-        <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" alt="Webpack"/>
-        <img src="https://img.shields.io/badge/REST_APIs-DC2626?style=flat-square" alt="REST APIs"/>
-        <img src="https://img.shields.io/badge/DOM-0F172A?style=flat-square" alt="DOM"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/aryan2064/web-wonders">
-          <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+- Combines PDF and image text extraction, calibrated TF-IDF logistic regression, rule-based warnings, and cross-document consistency checks.
+- Persists investigations in SQLite; visualizes shared identifiers as graphs and compares case wording with offline MiniLM embeddings.
+- On a held-out set of 3,505 job postings, the posting classifier recorded **92.67% fraud-class precision, 81.29% recall, and 86.60% F1**. Results on short scam messages are documented separately and are substantially weaker.
 
-<br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=7F1D1D&height=2&section=header" width="100%"/>
+`Python` · `FastAPI` · `Next.js` · `SQLite` · `scikit-learn` · `Docker` · `GitHub Actions`
 
-## Project Collections
+### [Campus P2P File Distribution System](https://github.com/aryan2064/Campus-P2P-File-Distribution-System)
+**Tracker-assisted peer-to-peer file sharing over a LAN**
 
-<table width="100%" align="center">
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <strong>The-Py-Lab</strong><br/>
-      Python utilities for scraping, APIs, encryption, media downloading, image processing, and DFS/BFS pathfinding.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python"/>
-      <img src="https://img.shields.io/badge/BeautifulSoup-DC2626?style=flat-square" alt="BeautifulSoup"/>
-      <img src="https://img.shields.io/badge/DFS%2FBFS-14B8A6?style=flat-square" alt="DFS BFS"/>
-      <img src="https://img.shields.io/badge/CLI-0F172A?style=flat-square" alt="CLI"/>
-      <br/><br/>
-      <a href="https://github.com/aryan2064/The-Py-Lab">
-        <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-      </a>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <strong>CPP-Craftsmanship</strong><br/>
-      C++ terminal projects covering expression parsing, state machines, game logic, and graph traversal.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-      <img src="https://img.shields.io/badge/Stacks-DC2626?style=flat-square" alt="Stacks"/>
-      <img src="https://img.shields.io/badge/FSM-14B8A6?style=flat-square" alt="FSM"/>
-      <img src="https://img.shields.io/badge/DFS%2FBFS-0F172A?style=flat-square" alt="DFS BFS"/>
-      <br/><br/>
-      <a href="https://github.com/aryan2064/CPP-Craftsmanship">
-        <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-      </a>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <strong>Quantum-Computing</strong><br/>
-      Coursework notebooks for qubit visualization, equivalent circuits, quantum adders/subtractors, and tunneling visuals.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
-      <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python"/>
-      <img src="https://img.shields.io/badge/Quantum_Circuits-DC2626?style=flat-square" alt="Quantum Circuits"/>
-      <img src="https://img.shields.io/badge/Visualization-14B8A6?style=flat-square" alt="Visualization"/>
-      <br/><br/>
-      <a href="https://github.com/aryan2064/Quantum-Computing">
-        <img src="https://img.shields.io/badge/View_Repo-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-      </a>
-    </td>
-  </tr>
-</table>
+A distributed file transfer prototype that separates peer discovery and swarm metadata from the actual transfer of file contents.
 
-<br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=DC2626&height=2&section=header" width="100%"/>
+- Implements a custom length-prefixed JSON protocol over raw TCP sockets for handshakes, bitfields, piece requests, and availability updates.
+- Schedules concurrent piece downloads using rarest-first selection, SHA-256 integrity verification, retries, and persistent piece manifests.
+- Includes tracker heartbeats and stale-peer eviction, a React dashboard, API and unit tests, and configurable transfer/scaling benchmarks.
 
-## Contact
+`JavaScript` · `Node.js` · `TCP sockets` · `Express` · `React` · `SHA-256`
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aryan-awasthi-9402b3289/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:aryanawasthi1974@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/aryan2064" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+### [Detoxify](https://github.com/aryan2064/Detoxify)
+**Interest-driven YouTube feed browser extension**
 
-<!-- Footer Capsule Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:7F1D1D,100:0F172A&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=65" alt="Footer"/>
-</p>
+A Chrome Manifest V3 extension that replaces the YouTube home feed with tutorials based on user-selected topics.
+
+- Fetches video metadata through the YouTube Data API and applies duration, view-count, title-keyword, and duplicate filters.
+- Connects a React extension popup and content script to an Express API, with interest profiles stored in MongoDB.
+
+`JavaScript` · `React` · `Chrome Extension APIs` · `Node.js` · `MongoDB` · `YouTube Data API`
+
+### [Neuron101](https://github.com/aryan2064/Neuron101)
+**Neural network from scratch**
+
+A tutorial-based learning project implementing a 784 → 10 → 10 handwritten-digit classifier using NumPy rather than a deep learning framework.
+
+- Implements vectorized forward propagation, ReLU, softmax, manual backpropagation, and full-batch gradient descent.
+- Includes a Jupyter notebook, handwritten mathematical derivations, and visualization of digit predictions.
+
+`Python` · `NumPy` · `Pandas` · `Matplotlib` · `Jupyter`
+
+---
+
+## Technical toolkit
+
+| Area | Technologies and concepts |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, C, C++, Java |
+| Backend & data | FastAPI, Node.js, Express, REST APIs, SQLite, MongoDB, SQLAlchemy |
+| Systems | TCP sockets, peer-to-peer protocols, Web Workers, WebAssembly, graph algorithms, state machines |
+| Frontend | React, Next.js, HTML, CSS, Vite, browser extension APIs |
+| Data & ML | NumPy, Pandas, scikit-learn, TF-IDF, logistic regression, embeddings |
+| Engineering tools | Git, GitHub, Docker, GitHub Actions, pytest, Vitest |
+
+---
+
+## Other work
+
+- [The-Py-Lab](https://github.com/aryan2064/The-Py-Lab) — Python utilities and experiments
+- [CPP-Craftsmanship](https://github.com/aryan2064/CPP-Craftsmanship) — C++ programming projects
+- [web-wonders](https://github.com/aryan2064/web-wonders) — web development experiments
+- [healthcare-app](https://github.com/aryan2064/healthcare-app) — Android healthcare prototype
+- [Quantum-Computing](https://github.com/aryan2064/Quantum-Computing) — quantum computing coursework and notebooks
