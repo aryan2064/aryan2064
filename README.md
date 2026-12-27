@@ -14,8 +14,8 @@
   <a href="https://leetcode.com/u/aryan2064/">
     <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode-api-faisalshohag.vercel.app%2Faryan2064&query=%24.totalSolved&label=LeetCode&suffix=%20solved&color=FFA116&style=flat-square&logo=leetcode&logoColor=white&cacheSeconds=3600" alt="LeetCode problems solved"/>
   </a>
-  <a href="https://codeforces.com/profile/aryan2064">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Daryan2064&query=%24.result%5B0%5D.rating&label=Codeforces&prefix=Rating%20&color=1F8ACB&style=flat-square&logo=codeforces&logoColor=white&cacheSeconds=3600" alt="Codeforces rating"/>
+  <a href="https://codeforces.com/profile/aryan2604">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Daryan2604&query=%24.result%5B0%5D.rating&label=Codeforces&prefix=Rating%20&color=1F8ACB&style=flat-square&logo=codeforces&logoColor=white&cacheSeconds=3600" alt="Codeforces rating"/>
   </a>
   <br/>
   <a href="https://www.linkedin.com/in/aryan-awasthi-9402b3289/">
